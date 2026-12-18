@@ -6,29 +6,23 @@ This repository contains a collection of Java practice programs developed while 
 
 📚 Topics
 
-JDBC Connectivity
+## 📂 Folder Structure
 
-Statement & PreparedStatement
+```text
+Advanced-Java/
+├── JDBC/
+│   ├── Connection/              # JdbcApp1.java
+│   ├── Statement/               # JdbcApp2.java, JdbcApp3.java
+│   ├── PreparedStatement/       # JdbcApp4.java, JdbcApp5.java, JdbcApp11.java, Employee_Management_System_task1.java
+│   ├── CallableStatement/       # JdbcApp7.java, Callable_Statement_Task4.java
+│   ├── TransactionManagement/   # JdbcApp8.java
+│   └── BatchProcessing/         # JdbcApp12.java
+└── Servlet/
+    ├── App1/
+    ├── App2/
+    └── App3/
+```
 
-CallableStatement
-
-ResultSet
-
-CRUD Operations
-
-Batch Processing
-
-Transaction Management
-
-Commit, Rollback & Savepoint
-
-Servlets
-
-JSP
-
-Hibernate
-
-JPA
 
 🛠️ Technologies Used
 
