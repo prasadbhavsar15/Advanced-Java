@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servlet-Form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="form-heading">
+        <span class="logo">Servlet</span>
+        <nav>
+            <span>Home</span>
+            <span>About</span>
+            <span>Help</span>
+        </nav>
+    </header>
+    <main>
+        <form action="fs" method="post">
+            <label for="name">Uer Name:</label>
+            <input type="text" id="name" placeholder="Enter Your Name" name="name">
+
+            <label for="age">Pasword :</label>
+            <input type="text" id="age" placeholder="javaisawesome" name="password">
+			
+			<button type="submit">click Here</button>
+			</form>
+			<form action="ps" method="post">
+			<label for="name">Product	 Name:</label>
+            <input type="text" id="name" placeholder="Enter Your Name" name="pname">
+
+            <label for="age">Product id :</label>
+            <input type="text" id="age" placeholder="p1234" name="pid">
+            
+            <label for="mobile">Product Qty:</label>
+            <input type="number" id="mobile" placeholder="4" name="qty">
+
+            
+            <label for="department">Price:</label>
+            <input type="number" id="department" placeholder="600" name="price">
+
+            <button type="submit">click Here</button>
+        </form>
+    </main>
+</body>
+</html>
