@@ -1,0 +1,28 @@
+# Compiled Java class files
+*.class
+
+# Build and output folders
+build/
+bin/
+target/
+out/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Eclipse IDE files
+.settings/
+.classpath
+.project
+.metadata/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+
+# OS-generated files
+.DS_Store
+Thumbs.db
