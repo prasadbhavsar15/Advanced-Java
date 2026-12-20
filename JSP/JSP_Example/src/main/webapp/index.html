@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servlet-Form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="form-heading">
+        <span class="logo">Servlet</span>
+        <nav>
+            <span>Home</span>
+            <span>About</span>
+            <span>Help</span>
+        </nav>
+    </header>
+    <main>
+        <form action="ms" method="post">
+            <label for="name">Product Name</label>
+            <input type="text" id="name" placeholder="Product Name" name="name">
+
+            <label for="pamt">Product ID </label>
+            <input type="number" placeholder="Product id" name="pid">
+
+            <label for="irate">Product price</label>
+            <input type="number" placeholder="Product Amount" name="amt">
+
+            <label for="time">Product Quantity</label>
+            <input type="number" placeholder="Product Quantity" name="qty">
+
+            <input type="submit" value="Submit" name="choice">
+        </form>
+
+    </main>
+</body>
+</html>
