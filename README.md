@@ -2,7 +2,7 @@
 
 A collection of Java learning examples focused on database access and Java web technologies. Examples are organized by topic rather than as one application.
 
-## Topics and layout
+## Topics and Layout
 
 - `JDBC/` — connection setup, `Statement`, `PreparedStatement`, callable statements, transactions, and batch processing
 - `Servlet/` — servlet exercises
@@ -15,7 +15,7 @@ A collection of Java learning examples focused on database access and Java web t
 - Oracle Database and a compatible JDBC driver for database examples
 - A servlet container configured for the servlet/JSP examples
 
-## Getting started
+## Getting Started
 
 1. Clone the repository:
    ```bash
