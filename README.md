@@ -1,49 +1,28 @@
-Advanced Java 💻
+# Advanced Java Practice
 
-Welcome to my Advanced Java Practice Repository!
+A collection of Java learning examples focused on database access and Java web technologies. Examples are organized by topic rather than as one application.
 
-This repository contains a collection of Java practice programs developed while learning Advanced Java concepts. Each program focuses on understanding a specific concept through practical implementation.
+## Topics and layout
 
-📚 Topics
+- `JDBC/` — connection setup, `Statement`, `PreparedStatement`, callable statements, transactions, and batch processing
+- `Servlet/` — servlet exercises
+- `JSP/` — JSP examples, including a small employee example
 
-## 📂 Folder Structure
+## Requirements
 
-```text
-Advanced-Java/
-├── JDBC/
-│   ├── Connection/              # JdbcApp1.java
-│   ├── Statement/               # JdbcApp2.java, JdbcApp3.java
-│   ├── PreparedStatement/       # JdbcApp4.java, JdbcApp5.java, JdbcApp11.java, Employee_Management_System_task1.java
-│   ├── CallableStatement/       # JdbcApp7.java, Callable_Statement_Task4.java
-│   ├── TransactionManagement/   # JdbcApp8.java
-│   └── BatchProcessing/         # JdbcApp12.java
-└── Servlet/
-    ├── App1/
-    ├── App2/
-    └── App3/
-```
+- A JDK compatible with the example being run
+- Eclipse or another Java IDE
+- Oracle Database and a compatible JDBC driver for database examples
+- A servlet container configured for the servlet/JSP examples
 
+## Getting started
 
-🛠️ Technologies Used
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/prasadbhavsar15/Advanced-Java.git
+   ```
+2. Open the required example folder/project in your IDE.
+3. For JDBC examples, configure the database connection and add the matching JDBC driver. Do not commit real database credentials.
+4. For servlet and JSP examples, configure a compatible servlet container and run the relevant web project.
 
-Java
-
-JDBC
-
-Oracle Database
-
-SQL
-
-Eclipse IDE
-
-🎯 Purpose
-
-Practice Advanced Java concepts.
-
-Improve programming and problem-solving skills.
-
-Understand database connectivity and operations.
-
-Maintain a collection of practical coding examples.
-
-Track continuous learning and progress.
+These are practice examples; individual examples may require their own database schema or project configuration. Review each example before running it.
